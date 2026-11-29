@@ -1777,7 +1777,7 @@
             "somatic": true,
             "verbal": false
         },
-        "description": "You create a sound or an image of an object within range that lasts for the duration. The illusion also ends if you dismiss it as an action or cast this spell again. If you create a sound, its volume can range from a whisper to a scream. It can be your voice, someone else's voice, a lion's roar, a beating of drums, or any other sound you choose. The sound continues unabated throughout the duration, or you can make discrete sounds at different times before the spell ends. If you create an image of an object—such as a chair, muddy ft.prints, or a small chest—it must be no larger than a 5-ft. cube. The image can't create sound, light, smell, or any other sensory effect. Physical interaction with the image reveals it to be an illusion, because things can pass through it. If a creature uses its action to examine the sound or image, the creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.",
+        "description": "You create a sound or an image of an object within range that lasts for the duration. The illusion also ends if you dismiss it as an action or cast this spell again. If you create a sound, its volume can range from a whisper to a scream. It can be your voice, someone else's voice, a lion's roar, a beating of drums, or any other sound you choose. The sound continues unabated throughout the duration, or you can make discrete sounds at different times before the spell ends. If you create an image of an object--such as a chair, muddy ft.prints, or a small chest--it must be no larger than a 5-ft. cube. The image can't create sound, light, smell, or any other sensory effect. Physical interaction with the image reveals it to be an illusion, because things can pass through it. If a creature uses its action to examine the sound or image, the creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.",
         "duration": "1 min.",
         "level": 0,
         "name": "Minor Illusion",
@@ -2724,7 +2724,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "By means of this spell, you use an animal to deliver a message. Choose a Tiny beast you can see within range, such as a squirrel, a blue jay, or a bat. You specify a location, which you must have visited, and a recipient who matches a general description, such as “a man or woman dressed in the uniform of the town guard” or “a red-haired dwarf wearing a pointed hat.” You also speak a message of up to twenty-five words. The target beast travels for the duration of the spell toward the specified location, covering about 50 miles per 24 hours for a flying messenger, or 25 miles for other animals. When the messenger arrives, it delivers your message to the creature that you described, replicating the sound of your voice. The messenger speaks only to a creature matching the description you gave. If the messenger doesn't reach its destination before the spell ends, the message is lost, and the beast makes its way back to where you cast this spell.",
+        "description": "By means of this spell, you use an animal to deliver a message. Choose a Tiny beast you can see within range, such as a squirrel, a blue jay, or a bat. You specify a location, which you must have visited, and a recipient who matches a general description, such as 'a man or woman dressed in the uniform of the town guard' or 'a red-haired dwarf wearing a pointed hat.' You also speak a message of up to twenty-five words. The target beast travels for the duration of the spell toward the specified location, covering about 50 miles per 24 hours for a flying messenger, or 25 miles for other animals. When the messenger arrives, it delivers your message to the creature that you described, replicating the sound of your voice. The messenger speaks only to a creature matching the description you gave. If the messenger doesn't reach its destination before the spell ends, the message is lost, and the beast makes its way back to where you cast this spell.",
         "duration": "24 hours",
         "higher_levels": "If you cast this spell using a spell slot of 3rd level or higher, the duration of the spell increases by 48 hours for each slot level above 2nd.",
         "level": "2",
@@ -4880,7 +4880,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "You plant four pieces of nonmagical ammunition—arrows or crossbow bolts—in the ground within range and lay magic upon them to protect an area. Until the spell ends, whenever a creature other than you comes within 30 ft. of the ammunition for the first time on a turn or ends its turn there, one piece of ammunition flies up to strike it. The creature must succeed on a Dexterity saving throw or take 1d6 piercing damage. The piece of ammunition is then destroyed. The spell ends when no ammunition remains. When you cast this spell, you can designate any creatures you choose, and the spell ignores them.",
+        "description": "You plant four pieces of nonmagical ammunition--arrows or crossbow bolts--in the ground within range and lay magic upon them to protect an area. Until the spell ends, whenever a creature other than you comes within 30 ft. of the ammunition for the first time on a turn or ends its turn there, one piece of ammunition flies up to strike it. The creature must succeed on a Dexterity saving throw or take 1d6 piercing damage. The piece of ammunition is then destroyed. The spell ends when no ammunition remains. When you cast this spell, you can designate any creatures you choose, and the spell ignores them.",
         "duration": "8 hours",
         "higher_levels": "When you cast this spell using a spell slot of 3rd level or higher, the amount of ammunition that can be affected increases by two for each slot level above 2nd.",
         "level": "2",
@@ -5291,7 +5291,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "Creates a tremor in a 100-ft.-radius circle centered on a visible ground point for the Duration. The area becomes difficult terrain, and creatures concentrating must make a Constitution save or lose concentration. When cast and at the end of each of your turns, creatures on the ground must make a Dexterity save or fall Prone. At the start of your next turn, 1d6 fissures open at DM-chosen locations. Each is 10 ft. wide, 1d10 × 10 ft. deep, and extends across the area. Creatures above them must make a Dexterity save or fall in. Successful saves move with the fissure's edge. Structures beneath fissures automatically collapse. Structures in contact with the ground take 50 bludgeoning damage when cast and at the start of each of your turns. Structures reduced to 0 HP collapse. Creatures within half the structure's height must make a Dexterity save. On a failure, they take 5d6 bludgeoning damage, fall Prone, and are buried, requiring a DC 20 Strength (Athletics) check as an action to escape. On a success, they take half damage and aren't knocked Prone or buried.",
+        "description": "Creates a tremor in a 100-ft.-radius circle centered on a visible ground point for the Duration. The area becomes difficult terrain, and creatures concentrating must make a Constitution save or lose concentration. When cast and at the end of each of your turns, creatures on the ground must make a Dexterity save or fall Prone. At the start of your next turn, 1d6 fissures open at DM-chosen locations. Each is 10 ft. wide, 1d10 x 10 ft. deep, and extends across the area. Creatures above them must make a Dexterity save or fall in. Successful saves move with the fissure's edge. Structures beneath fissures automatically collapse. Structures in contact with the ground take 50 bludgeoning damage when cast and at the start of each of your turns. Structures reduced to 0 HP collapse. Creatures within half the structure's height must make a Dexterity save. On a failure, they take 5d6 bludgeoning damage, fall Prone, and are buried, requiring a DC 20 Strength (Athletics) check as an action to escape. On a success, they take half damage and aren't knocked Prone or buried.",
         "duration": "Up to 1 min.",
         "level": "8",
         "name": "Earthquake",
@@ -6628,7 +6628,7 @@
             "somatic": false,
             "verbal": true
         },
-        "description": "This spell instantly transports you and up to eight willing creatures of your choice that you can see within range, or a single object, that you can see within range, to a destination you select. If you target an object, it must be able to fit entirely inside a 10-ft. cube, and it can't be held or carried by an unwilling creature.\n\nThe destination you choose must be known to you, and it must be on the same plane of existence as you. Your familiarity with the destination determines whether you arrive there successfully. The DM rolls d100 and consults the table. Familiarity:\nPermanent Circle: Know the sigil sequence of a permanent Teleportation Circle.\nAssociated Object: Possess an object taken from the destination within the last 6 months.\nVery Familiar: Frequently visited, carefully studied, or currently visible.\nSeen Casually: Seen more than once but not well known.\nViewed Once: Seen once, possibly through magic.\nDescription: Know the location and appearance through a description or map.\nFalse Destination: A nonexistent location or an illusion mistaken for a real place.\nResults: On Target: Arrive exactly where intended. Off Target: Arrive a random distance and direction away. Distance is 1d10 × 1d10% of the total travel distance. Similar Area: Arrive in the closest visually or thematically similar location, potentially anywhere on the plane. Mishap: Each transported creature or object takes 3d10 force damage, then the DM rerolls the table. Multiple Mishaps can occur, dealing damage each time.",
+        "description": "This spell instantly transports you and up to eight willing creatures of your choice that you can see within range, or a single object, that you can see within range, to a destination you select. If you target an object, it must be able to fit entirely inside a 10-ft. cube, and it can't be held or carried by an unwilling creature.\n\nThe destination you choose must be known to you, and it must be on the same plane of existence as you. Your familiarity with the destination determines whether you arrive there successfully. The DM rolls d100 and consults the table. Familiarity:\nPermanent Circle: Know the sigil sequence of a permanent Teleportation Circle.\nAssociated Object: Possess an object taken from the destination within the last 6 months.\nVery Familiar: Frequently visited, carefully studied, or currently visible.\nSeen Casually: Seen more than once but not well known.\nViewed Once: Seen once, possibly through magic.\nDescription: Know the location and appearance through a description or map.\nFalse Destination: A nonexistent location or an illusion mistaken for a real place.\nResults: On Target: Arrive exactly where intended. Off Target: Arrive a random distance and direction away. Distance is 1d10 x 1d10% of the total travel distance. Similar Area: Arrive in the closest visually or thematically similar location, potentially anywhere on the plane. Mishap: Each transported creature or object takes 3d10 force damage, then the DM rerolls the table. Multiple Mishaps can occur, dealing damage each time.",
         "duration": "Instantaneous",
         "level": "7",
         "name": "Teleport",
@@ -8189,7 +8189,6 @@
             "material": true,
             "materials_needed": [
                 "incense and powdered diamond worth at least 200 gp, which the spell consumes"
-                
             ],
             "raw": "V, S, M, (incense and powdered diamond worth at least 200 gp, which the spell consumes)",
             "somatic": true,
@@ -8725,7 +8724,7 @@
         "components": {
             "material": true,
             "materials_needed": [
-                "incense worth 250 gp, and four ivory strips worth 50 gp "
+                "incense worth 250 gp, and four ivory strips worth 50 gp"
             ],
             "raw": "V, S, M (incense worth at least 250 gp, which the spell consumes, and four ivory strips worth at least 50 gp each)",
             "somatic": true,
@@ -8904,7 +8903,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "Describe or name an object that is familiar to you. You sense the direction to the object's location, as long as that object is within 1,000 ft. of you. If the object is in motion, you know the direction of its movement. The spell can locate a specific object known to you, as long as you have seen it up close-—within 30 ft.-—at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon. This spell can't locate an object if any thickness of lead, even a thin sheet, blocks a direct path between you and the object.",
+        "description": "Describe or name an object that is familiar to you. You sense the direction to the object's location, as long as that object is within 1,000 ft. of you. If the object is in motion, you know the direction of its movement. The spell can locate a specific object known to you, as long as you have seen it up close--within 30 ft.--at least once. Alternatively, the spell can locate the nearest object of a particular kind, such as a certain kind of apparel, jewelry, furniture, tool, or weapon. This spell can't locate an object if any thickness of lead, even a thin sheet, blocks a direct path between you and the object.",
         "duration": "Up to 10 min.",
         "level": "2",
         "name": "Locate Object",
@@ -9528,7 +9527,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "You return a dead creature you touch to life, provided that it has been dead no longer than 10 days. If the creature's soul is both willing and at liberty to rejoin the body, the creature returns to life with 1 hit point. This spell also neutralizes any poisons and cures nonmagical diseases that affected the creature at the time it died. This spell doesn't, however, remove magical diseases, curses, or similar effects; if these aren't first removed prior to casting the spell, they take effect when the creature returns to life. The spell can't return an undead creature to life. This spell closes all mortal wounds, but it doesn't restore missing body parts. If the creature is lacking body parts or organs integral for its survival—its head, for instance—the spell automatically fails. Coming back from the dead is an ordeal. The target takes a −4 penalty to all attack rolls, saving throws, and ability checks. Every time the target finishes a long rest, the penalty is reduced by 1 until it disappears.",
+        "description": "You return a dead creature you touch to life, provided that it has been dead no longer than 10 days. If the creature's soul is both willing and at liberty to rejoin the body, the creature returns to life with 1 hit point. This spell also neutralizes any poisons and cures nonmagical diseases that affected the creature at the time it died. This spell doesn't, however, remove magical diseases, curses, or similar effects; if these aren't first removed prior to casting the spell, they take effect when the creature returns to life. The spell can't return an undead creature to life. This spell closes all mortal wounds, but it doesn't restore missing body parts. If the creature is lacking body parts or organs integral for its survival--its head, for instance--the spell automatically fails. Coming back from the dead is an ordeal. The target takes a -4 penalty to all attack rolls, saving throws, and ability checks. Every time the target finishes a long rest, the penalty is reduced by 1 until it disappears.",
         "duration": "Instantaneous",
         "level": "5",
         "name": "Raise Dead",
@@ -10104,7 +10103,7 @@
             "somatic": false,
             "verbal": true
         },
-        "description": "As you cast the spell, you draw a 10-ft.-diameter circle on the ground inscribed with sigils that link your location to a permanent teleportation circle of your choice, whose sigil sequence you know and that is on the same plane of existence as you. A shimmering portal opens within the circle you drew and remains open until the end of your next turn. Any creature that enters the portal instantly appears within 5 ft. of the destination circle or in the nearest unoccupied space if that space is occupied. Each such circle includes a unique sigil sequence—-a string of magical runes arranged in a particular pattern. When you first gain the ability to cast this spell, you learn the sigil sequences for two destinations on the Material Plane, determined by the DM. You can learn additional sigil sequences during your adventures. You can commit a new sigil sequence to memory after studying it for 1 min. You can create a permanent teleportation circle by casting this spell in the same location every day for one year. You need not use the circle to teleport when you cast the spell in this way.",
+        "description": "As you cast the spell, you draw a 10-ft.-diameter circle on the ground inscribed with sigils that link your location to a permanent teleportation circle of your choice, whose sigil sequence you know and that is on the same plane of existence as you. A shimmering portal opens within the circle you drew and remains open until the end of your next turn. Any creature that enters the portal instantly appears within 5 ft. of the destination circle or in the nearest unoccupied space if that space is occupied. Each such circle includes a unique sigil sequence--a string of magical runes arranged in a particular pattern. When you first gain the ability to cast this spell, you learn the sigil sequences for two destinations on the Material Plane, determined by the DM. You can learn additional sigil sequences during your adventures. You can commit a new sigil sequence to memory after studying it for 1 min. You can create a permanent teleportation circle by casting this spell in the same location every day for one year. You need not use the circle to teleport when you cast the spell in this way.",
         "duration": "1 round",
         "level": "5",
         "name": "Teleportation Circle",
@@ -10354,7 +10353,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "Create a nonmagical stone wall of up to ten contiguous 10×10-ft. panels (6 inches thick), or ten 10×20-ft. panels (3 inches thick). The wall can take any shape, need not be vertical or rest on a foundation, but must merge with and be supported by existing stone. Spans longer than 20 ft. require halving panel sizes to create supports. Creatures whose spaces are crossed are pushed to one side (your choice). A creature enclosed by the wall can make a Dex save and use its reaction to move up to its speed out of the enclosure. Each panel has AC 15 and 30 HP per inch of thickness. Destroyed panels may cause connected panels to collapse. You can shape the wall crudely into battlements or similar structures. If you maintain concentration for the full duration, the wall becomes permanent and cannot be dispelled. Otherwise, it disappears when the spell ends.",
+        "description": "Create a nonmagical stone wall of up to ten contiguous 10x10-ft. panels (6 inches thick), or ten 10x20-ft. panels (3 inches thick). The wall can take any shape, need not be vertical or rest on a foundation, but must merge with and be supported by existing stone. Spans longer than 20 ft. require halving panel sizes to create supports. Creatures whose spaces are crossed are pushed to one side (your choice). A creature enclosed by the wall can make a Dex save and use its reaction to move up to its speed out of the enclosure. Each panel has AC 15 and 30 HP per inch of thickness. Destroyed panels may cause connected panels to collapse. You can shape the wall crudely into battlements or similar structures. If you maintain concentration for the full duration, the wall becomes permanent and cannot be dispelled. Otherwise, it disappears when the spell ends.",
         "duration": "Up to 10 min.",
         "level": "5",
         "name": "Wall of Stone",
@@ -10797,7 +10796,7 @@
             "somatic": true,
             "verbal": false
         },
-        "description": "You instantaneously expand the flame 5 ft. in one direction, provided that wood or other fuel is present in the new location. You instantaneously extinguish the flames within the cube. You double or halve the area of bright light and dim light cast by the flame, change its color, or both. The change lasts for 1 hour. You cause simple shapes—such as the vague form of a creature, an inanimate object, or a location—to appear within the flames and animate as you like. The shapes last for 1 hour. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.",
+        "description": "You instantaneously expand the flame 5 ft. in one direction, provided that wood or other fuel is present in the new location. You instantaneously extinguish the flames within the cube. You double or halve the area of bright light and dim light cast by the flame, change its color, or both. The change lasts for 1 hour. You cause simple shapes--such as the vague form of a creature, an inanimate object, or a location--to appear within the flames and animate as you like. The shapes last for 1 hour. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.",
         "duration": "Instantaneous or 1 hour (see below)",
         "level": 0,
         "name": "Control Flames",
@@ -11660,7 +11659,7 @@
         "level": "4",
         "name": "Watery Sphere",
         "range": "90 ft.",
-        "ritual": false, 
+        "ritual": false,
         "school": "conjuration",
         "tags": [
             "druid",
@@ -11687,7 +11686,7 @@
             "somatic": false,
             "verbal": true
         },
-        "description": "Create a 10-ft-radius, 30-ft-high whirlwind centered on a ground point. As an action, move it up to 30 ft. along the ground. It sucks up unsecured, unattended Medium or smaller objects. Creatures entering the whirlwind or whose space it enters for the first time on a turn make a Dex save, taking 10d6 bludgeoning damage on failure or half on success. Large or smaller creatures that fail must also succeed on a Str save or become Restrained. Restrained creatures move with the whirlwind and rise 5 ft. at the start of each turn until reaching the top. When the spell ends, they fall unless they can stay aloft. A Restrained creature can use an action to make a Str or Dex check against your spell save DC. On success, it escapes and is hurled 3d6 × 10 ft. in a random direction.",
+        "description": "Create a 10-ft-radius, 30-ft-high whirlwind centered on a ground point. As an action, move it up to 30 ft. along the ground. It sucks up unsecured, unattended Medium or smaller objects. Creatures entering the whirlwind or whose space it enters for the first time on a turn make a Dex save, taking 10d6 bludgeoning damage on failure or half on success. Large or smaller creatures that fail must also succeed on a Str save or become Restrained. Restrained creatures move with the whirlwind and rise 5 ft. at the start of each turn until reaching the top. When the spell ends, they fall unless they can stay aloft. A Restrained creature can use an action to make a Str or Dex check against your spell save DC. On success, it escapes and is hurled 3d6 x 10 ft. in a random direction.",
         "duration": "Up to 1 min.",
         "level": "7",
         "name": "Whirlwind",
@@ -12021,7 +12020,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "You conjure a Phantom watchdog in an unoccupied space that you can see within range, where it remains for the Duration, until you dismiss it as an Action, or until you move more than 100 ft. away from it. The hound is Invisible to all Creatures except you and can't be harmed. When a Small or larger creature comes within 30 ft. of it without first speaking the password that you specify when you cast this spell, the hound starts barking loudly. The hound sees invisib⁠le Creatures and can see into the Ethereal Plane. It ignores illusions. At the start of each of your turns, the hound attempts to bite one creature within 5 ft. of it that is Hostile to you. The hound's Attack bonus is equal to your Spellcasting ability modifier + your Proficiency bonus. On a hit, it deals 4d8 piercing damage.",
+        "description": "You conjure a Phantom watchdog in an unoccupied space that you can see within range, where it remains for the Duration, until you dismiss it as an Action, or until you move more than 100 ft. away from it. The hound is Invisible to all Creatures except you and can't be harmed. When a Small or larger creature comes within 30 ft. of it without first speaking the password that you specify when you cast this spell, the hound starts barking loudly. The hound sees invisible Creatures and can see into the Ethereal Plane. It ignores illusions. At the start of each of your turns, the hound attempts to bite one creature within 5 ft. of it that is Hostile to you. The hound's Attack bonus is equal to your Spellcasting ability modifier + your Proficiency bonus. On a hit, it deals 4d8 piercing damage.",
         "duration": "8 hours",
         "level": "4",
         "name": "Mordenkainen's Faithful Hound",
@@ -12052,7 +12051,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "Create a furnished extradimensional mansion of up to 50 rooms (each a 10-ft cube) with a floor plan and decorations of your choice. Choose the entrance's location; it is a faintly shimmering 5×10-ft portal. You and designated creatures can enter while it is open. You can open or close it within 30 ft.; when closed, it is invisible. The mansion has clean, warm air, enough food for a nine-course banquet for 100 people, and 100 obedient, nearly transparent servants. They can perform normal household tasks but cannot attack or directly harm creatures. They cannot leave the mansion. Furnishings and objects created by the spell turn to smoke if removed. When the spell ends, all creatures and objects inside are expelled into the nearest open spaces outside the entrance.",
+        "description": "Create a furnished extradimensional mansion of up to 50 rooms (each a 10-ft cube) with a floor plan and decorations of your choice. Choose the entrance's location; it is a faintly shimmering 5x10-ft portal. You and designated creatures can enter while it is open. You can open or close it within 30 ft.; when closed, it is invisible. The mansion has clean, warm air, enough food for a nine-course banquet for 100 people, and 100 obedient, nearly transparent servants. They can perform normal household tasks but cannot attack or directly harm creatures. They cannot leave the mansion. Furnishings and objects created by the spell turn to smoke if removed. When the spell ends, all creatures and objects inside are expelled into the nearest open spaces outside the entrance.",
         "duration": "24 hours",
         "level": "7",
         "name": "Mordenkainen's Magnificent Mansion",
@@ -12083,7 +12082,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "You make an area within range magically secure. The area is a cube that can be as small as 5 ft. to as large as 100 ft. on each side. The spell lasts for the Duration or until you use an Action to dismiss it.\n\nWhen you cast the spell, you decide what sort of security the spell provides, choosing any or all of the following properties:\n Sound can't pass through the barrier at The Edge of the warded area.\nThe barrier of the warded area appears dark and foggy, preventing Vision (including darkvision) through it.\nSensors created by Divination s⁠pells can't appear inside the protected area or pass through the barrier at its perimeter.\nCreatures in the area can't be targeted by d⁠ivination s⁠pells.\nNothing can Teleport into or out of the warded area.\nPlanar Travel is blocked within the warded area.\nCasting this spell on the same spot every day for a year makes this Effect permanent.",
+        "description": "You make an area within range magically secure. The area is a cube that can be as small as 5 ft. to as large as 100 ft. on each side. The spell lasts for the Duration or until you use an Action to dismiss it.\n\nWhen you cast the spell, you decide what sort of security the spell provides, choosing any or all of the following properties:\n Sound can't pass through the barrier at The Edge of the warded area.\nThe barrier of the warded area appears dark and foggy, preventing Vision (including darkvision) through it.\nSensors created by Divination spells can't appear inside the protected area or pass through the barrier at its perimeter.\nCreatures in the area can't be targeted by divination spells.\nNothing can Teleport into or out of the warded area.\nPlanar Travel is blocked within the warded area.\nCasting this spell on the same spot every day for a year makes this Effect permanent.",
         "duration": "24 hours",
         "higher_levels": "When you cast this spell using a spell slot of 5th Level or higher, you can increase the size of the cube by 100 ft. for each slot level beyond 4th. Thus you could protect a cube that can be up to 200 ft. on one side by using a spell slot of 5th Level.",
         "level": "4",
@@ -12115,7 +12114,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "You create a sword-shaped plane of force that hovers within range. It lasts for the Duration. When the sword appears, you make a melee spell Attack against a target of your choice within 5 ft. of the sword. On a hit, the target takes 3d10 force damage. Until the spell ends, you can use a bonus Action on each of your turns to move the sword up to 20 ft. to a spot you can see and repeat this Attack against the same target or a different one. Until the spell ends, you can use a b⁠onus Action on each of your turns to move the sword up to 20 ft. to a spot you can see and repeat this Attack against the same target or a different one.",
+        "description": "You create a sword-shaped plane of force that hovers within range. It lasts for the Duration. When the sword appears, you make a melee spell Attack against a target of your choice within 5 ft. of the sword. On a hit, the target takes 3d10 force damage. Until the spell ends, you can use a bonus Action on each of your turns to move the sword up to 20 ft. to a spot you can see and repeat this Attack against the same target or a different one. Until the spell ends, you can use a bonus Action on each of your turns to move the sword up to 20 ft. to a spot you can see and repeat this Attack against the same target or a different one.",
         "duration": "Up to 1 min.",
         "level": "7",
         "name": "Mordenkainen's Sword",
@@ -12145,7 +12144,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "You place an Illusion on a creature or an object you touch so that Divination Spells reveal false information about it. The target can be a willing creature or an object that isn't being carried or worn by another creature. When you cast the spell, choose one or both of the following Effects. The Effect lasts for the Duration. If you cast this spell on the same creature or object every day for 30 days, placing the same Effect on it each time, the i⁠llusion lasts until it is dispelled. You change the way the target appears to Spells and Magical Effects, such as Detect Magic, that detect Magical auras. You can make a nonmagical object appear magical, a Magical object appear nonmagical, or change the object's Magical aura so that it appears to belong to a specific School of Magic that you choose. When you use this Effect on an object, you can make the false magic apparent to any creature that handles the item. You change the way the target appears to Spells and Magical Effects that detect Creature Types, such as a paladin's Divine Sense or the trigger of a symbol spell. You choose a Creature Type and other Spells and Magical Effects treat the target as if it were a creature of that type or of that Alignment.",
+        "description": "You place an Illusion on a creature or an object you touch so that Divination Spells reveal false information about it. The target can be a willing creature or an object that isn't being carried or worn by another creature. When you cast the spell, choose one or both of the following Effects. The Effect lasts for the Duration. If you cast this spell on the same creature or object every day for 30 days, placing the same Effect on it each time, the illusion lasts until it is dispelled. You change the way the target appears to Spells and Magical Effects, such as Detect Magic, that detect Magical auras. You can make a nonmagical object appear magical, a Magical object appear nonmagical, or change the object's Magical aura so that it appears to belong to a specific School of Magic that you choose. When you use this Effect on an object, you can make the false magic apparent to any creature that handles the item. You change the way the target appears to Spells and Magical Effects that detect Creature Types, such as a paladin's Divine Sense or the trigger of a symbol spell. You choose a Creature Type and other Spells and Magical Effects treat the target as if it were a creature of that type or of that Alignment.",
         "duration": "24 hours",
         "level": "2",
         "name": "Nystul's Magic Aura",
@@ -12207,7 +12206,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "A s⁠phere of shimmering force encloses a creature or object of Large size or smaller within range. An unwilling creature must make a Dexterity saving throw. On a failed save, the creature is enclosed for the Duration. Nothing—not physical Objects, energy, or other spell effects—can pass through the barrier, in or out, though a creature in the s⁠phere can breathe there. The s⁠phere is immune to all damage, and a creature or object inside can't be damaged by Attacks or Effects originating from outside, nor can a creature inside the s⁠phere damage anything outside it. The s⁠phere is weightless and just large enough to contain the creature or object inside. An enclosed creature can use its Action to push against the sphere's walls and thus roll the s⁠phere at up to half the creature's speed. Similarly, the globe can be picked up and moved by other Creatures. A Disintegrate spell targeting the globe destroys it without harming anything inside it.",
+        "description": "A sphere of shimmering force encloses a creature or object of Large size or smaller within range. An unwilling creature must make a Dexterity saving throw. On a failed save, the creature is enclosed for the Duration. Nothing--not physical Objects, energy, or other spell effects--can pass through the barrier, in or out, though a creature in the sphere can breathe there. The sphere is immune to all damage, and a creature or object inside can't be damaged by Attacks or Effects originating from outside, nor can a creature inside the sphere damage anything outside it. The sphere is weightless and just large enough to contain the creature or object inside. An enclosed creature can use its Action to push against the sphere's walls and thus roll the sphere at up to half the creature's speed. Similarly, the globe can be picked up and moved by other Creatures. A Disintegrate spell targeting the globe destroys it without harming anything inside it.",
         "duration": "Up to 1 min.",
         "level": "4",
         "name": "Otiluke's Resilient Sphere",
@@ -12235,7 +12234,7 @@
             "somatic": false,
             "verbal": true
         },
-        "description": "Choose one creature that you can see within range. The target begins a comic dance in place: shuffling, tapping its ft., and capering for the Duration. Creatures that can't be Charmed are immune to this spell. A Dancing creature must use all its Movement to dance without leaving its space and has disadvantage on Dexterity Saving Throws and Attack rolls. While the target is affected by this spell, other Creatures have advantage on a⁠ttack rolls against it. As an Action, a Dancing creature makes a Wisdom saving throw to regain control of itself. On a successful save, the spell ends.",
+        "description": "Choose one creature that you can see within range. The target begins a comic dance in place: shuffling, tapping its ft., and capering for the Duration. Creatures that can't be Charmed are immune to this spell. A Dancing creature must use all its Movement to dance without leaving its space and has disadvantage on Dexterity Saving Throws and Attack rolls. While the target is affected by this spell, other Creatures have advantage on attack rolls against it. As an Action, a Dancing creature makes a Wisdom saving throw to regain control of itself. On a successful save, the spell ends.",
         "duration": "Up to 1 min.",
         "level": "6",
         "name": "Otto's Irresistible Dance",
@@ -12367,7 +12366,7 @@
         "type": "1st-level conjuration",
         "save": "STR",
         "concentration": false
-},
+    },
     "mind sliver": {
         "casting_time": "1 action",
         "classes": [
@@ -12397,7 +12396,7 @@
         "type": "enchantment cantrip",
         "save": "INT",
         "concentration": false
-},
+    },
     "hunger of hadar": {
         "casting_time": "1 action",
         "classes": [
@@ -12412,7 +12411,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": " A 20-foot-radius sphere of blackness and bitter cold appears, centered on a point within range and lasting for the duration. This void is filled with a cacophony of soft whispers and slurping noises that can be heard up to 30 feet away. No light, magical or otherwise, can illuminate the area, and creatures fully within the area are blinded. The void creates a warp in the fabric of space, and the area is difficult terrain. Any creature that starts its turn in the area takes 2d6 cold damage. Any creature that ends its turn in the area must succeed on a Dexterity saving throw or take 2d6 acid damage.",
+        "description": "A 20-foot-radius sphere of blackness and bitter cold appears, centered on a point within range and lasting for the duration. This void is filled with a cacophony of soft whispers and slurping noises that can be heard up to 30 feet away. No light, magical or otherwise, can illuminate the area, and creatures fully within the area are blinded. The void creates a warp in the fabric of space, and the area is difficult terrain. Any creature that starts its turn in the area takes 2d6 cold damage. Any creature that ends its turn in the area must succeed on a Dexterity saving throw or take 2d6 acid damage.",
         "duration": "1 round",
         "level": "3",
         "name": "Hunger of Hadar",
@@ -12426,7 +12425,7 @@
         "type": "3rd-level conjuration",
         "save": "DEX",
         "concentration": false
-},
+    },
     "summon construct": {
         "casting_time": "1 action",
         "classes": [
@@ -12455,34 +12454,5 @@
         "type": "4th-level conjuration",
         "save": "",
         "concentration": true
-},
-    "summon construct": {
-        "casting_time": "1 action",
-        "classes": [
-            "artificer"
-        ],
-        "components": {
-            "material": true,
-            "materials_needed": [
-                "An ornate stone and lockbox worth 400 gp"
-            ],
-            "raw": "V, S, M",
-            "somatic": true,
-            "verbal": true
-        },
-        "description": "You call forth the spirit of a construct. It manifests in an unoccupied space that you can see within range. This corporeal form uses the Construct Spirit stat block. When you cast the spell, choose a material: Clay, Metal, or Stone. The creature resembles a golem or a modron (your choice) made of the chosen material, which determines certain traits in its stat block.",
-        "duration": "1 round",
-        "level": "4",
-        "name": "Summon Construct",
-        "range": "90 ft.",
-        "ritual": false,
-        "school": "conjuration",
-        "tags": [
-            "artificer",
-            "level4"
-        ],
-        "type": "4th-level conjuration",
-        "save": "",
-        "concentration": true
-}
+    }
 }
