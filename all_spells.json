@@ -7641,7 +7641,7 @@
             "somatic": true,
             "verbal": true
         },
-        "description": "Choose a visible creature or object (not worn/carried). An unwilling creature can make a Con save to resist. A creature's worn and carried items change size with it; dropped items immediately return to normal size.\nEnlarge: Doubles dimensions, multiplies weight by 8, and increases size by one category (or as much as space allows). Gains advantage on Str checks and saves. Its weapons enlarge and deal +1d4 damage.\nReduce: Halves dimensions, reduces weight to 1/8, and decreases size by one category. Gains disadvantage on Str checks and saves. Its weapons shrink and deal −1d4 damage (minimum 1).",
+        "description": "Choose a visible creature or object (not worn/carried). An unwilling creature can make a Con save to resist. A creature's worn and carried items change size with it; dropped items immediately return to normal size.\nEnlarge: Doubles dimensions, multiplies weight by 8, and increases size by one category (or as much as space allows). Gains advantage on Str checks and saves. Its weapons enlarge and deal +1d4 damage.\nReduce: Halves dimensions, reduces weight to 1/8, and decreases size by one category. Gains disadvantage on Str checks and saves. Its weapons shrink and deal -1d4 damage (minimum 1).",
         "duration": "Up to 1 min.",
         "level": "2",
         "name": "Enlarge/Reduce",
