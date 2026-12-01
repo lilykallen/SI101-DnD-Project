@@ -5492,8 +5492,7 @@
         "profs": {
           "armor": [],
           "weapons": [
-            "pick melee",
-            "pick ranged"
+            "pick"
           ],
           "tools": [
             "pick"
