@@ -5495,7 +5495,9 @@
             "pick melee",
             "pick ranged"
           ],
-          "tools": []
+          "tools": [
+            "pick"
+          ]
         },
         "features": {
           "Path of the Kensei": {
