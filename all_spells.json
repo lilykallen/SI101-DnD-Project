@@ -12454,5 +12454,34 @@
         "type": "4th-level conjuration",
         "save": "",
         "concentration": true
+    },
+    "armor of agathys": {
+        "casting_time": "1 action",
+        "classes": [
+            "warlock"
+        ],
+        "components": {
+            "material": true,
+            "materials_needed": [
+                "A cup of water"
+            ],
+            "raw": "V, S, M",
+            "somatic": true,
+            "verbal": true
+        },
+        "description": "A protective magical force surrounds you, manifesting as a spectral frost that covers you and your gear. You gain 5 temporary hit points for the duration. If a creature hits you with a melee attack while you have these hit points, the creature takes 5 cold damage.",
+        "duration": "1 hour",
+        "level": "1",
+        "name": "Armor of Agathys",
+        "range": "Self",
+        "ritual": false,
+        "school": "abjuration",
+        "tags": [
+            "warlock",
+            "level1"
+        ],
+        "type": "1st-level abjuration",
+        "save": "",
+        "concentration": false
     }
 }
